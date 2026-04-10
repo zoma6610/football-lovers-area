@@ -1,0 +1,133 @@
+/* Reset and Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff;
+    color: #333;
+    transition: background 0.5s, color 0.5s;
+  }
+  header {
+    background: #001f55;
+    color: white;
+    padding: 1rem;
+    text-align: center;
+  }
+  .logo {
+    font-size: 2rem;
+    font-weight: bold;
+    animation: rotate 5s linear infinite;
+  }
+  nav a {
+    margin: 0 1rem;
+    color: #b3ff00;
+    text-decoration: none;
+  }
+  main {
+    padding: 2rem;
+    text-align: center;
+  }
+  footer {
+    background: #002d7a;
+    color: white;
+    padding: 1rem;
+    margin-top: 2rem;
+  }
+  
+
+  #darkToggle {
+    display: none;
+  }
+  .toggle-label {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background: #222;
+    color: white;
+    padding: 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    z-index: 100;
+  }
+  #darkToggle:checked ~ * {
+    background: #111 !important;
+    color: #eee !important;
+  }
+
+
+  .hero {
+    padding: 2rem;
+  }
+  .emblem {
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 1rem;
+    background: gold;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  
+
+  .team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  .card {
+    border: 2px solid #c8ff00;
+    padding: 1rem;
+    transition: transform 0.3s;
+  }
+  .card:hover {
+    transform: scale(1.05);
+    background: #fafafa;
+  }
+
+  .banner {
+    background: #51ff00;
+    color: #000;
+    padding: 0.5rem;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: scroll 12s linear infinite;
+  }
+  @keyframes scroll {
+    0% { transform: translateX(50%); }
+    100% { transform: translateX(-50%); }
+  }
+  
+  .faq details {
+    margin: 1rem auto;
+    max-width: 600px;
+    background: #eee;
+    padding: 1rem;
+    border-left: 4px solid #59ff00;
+  }
+  
+  .easter input {
+    padding: 0.5rem;
+    margin-top: 1rem;
+  }
+  .easter:focus-within .hidden-message {
+    display: block;
+  }
+  .hidden-message {
+    display: none;
+    margin-top: 1rem;
+    color: #0b1e40;
+    font-weight: bold;
+  }
+  
+  @keyframes rotate {
+    0% { transform: rotate(0); }
+    100% { transform: rotate(360deg); }
+  }
+  @keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+  }
+  
